@@ -2,7 +2,7 @@
 ### Hi! I'm Kai, your mentor. Pleased to meet you.
 
 # Table of Contents
-1. [Example](#example)
+1. [What is JavaScript](#what-is-javascript)
 2. [Example2](#example2)
 3. [Third Example](#third-example)
 
