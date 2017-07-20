@@ -49,9 +49,9 @@ The latest ECMAScript standard defines seven data types:
 Six data types that are primitives: 
 * [`Number`](#number)
 * [`Boolean`](#boolean)
+* [`String`](#string)
 * [`Null`](#null)
 * [`Undefined`](#undefined)
-* [`String`](#string)
 * `Symbol` (new in ECMAScript 6)
 
 and `Object`
