@@ -10,7 +10,9 @@ External References:
 `//MDN stands for More Detailed Notes (lul)`
 
 Types of variables: 
+
 The latest ECMAScript standard defines seven data types:
+
 Six data types that are primitives: 
 * `Number`
 * `Boolean`
