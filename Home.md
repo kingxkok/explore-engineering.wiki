@@ -1,7 +1,7 @@
 # Welcome to PONG: Video Game Design Project
 
 ## Lesson notes
-### W1D1: Basics
+## W1D1: Basics
 Variables. As their name suggests, they are modifiable values. You can change them. 
 
 External References:
