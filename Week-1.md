@@ -124,7 +124,10 @@ somevar = null; //No problem!
 
 ## Day 2: Numbers
 
-Non-associative Multiplication
+**Non-associative Multiplication**
+Associativity means no matter where you put the brackets, the answer is the same. (A*B)*C equals A*(B*C).  
+This is not necessarily true in JavaScript (or any other coding language).
+
 ```javascript
 > 1.7*1.9*10761.32
 34759.0636
@@ -141,7 +144,7 @@ Non-associative Multiplication
 false
 ```
 
-Bit-wise operations
+**Bit-wise operations**
 ```javascript
 5&3 === 1 //????????????
 94&75 === 74 
@@ -157,7 +160,7 @@ Bit-wise operations
 //bit-wise XOR
 ```
 
-Numbers are in [IEEE754 format](https://youtu.be/YCuoisoYbZU)  
+### Numbers are in [IEEE754 format](https://youtu.be/YCuoisoYbZU)  
 But, bitwise operations convert Numbers to 32-bit integers for bitwise operations.  
 (Convertor)[https://www.h-schmidt.net/FloatConverter/IEEE754.html]
 `56 => 0x42600000 (01000010011000000000000000000000) in IEEE754 => 0b0...0111000 in 32-bit Integer representation`
