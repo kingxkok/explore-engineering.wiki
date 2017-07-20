@@ -3,7 +3,8 @@
 
 ### Lesson notes
 ### W1D1: Basics
-Variables. As their name suggests, they are modifiable values. You can change them.
+Variables. As their name suggests, they are modifiable values. You can change them. 
+
 Types of variables: [W3Schools Page](https://www.w3schools.com/js/js_datatypes.asp)
 
 The latest ECMAScript standard defines seven data types:
