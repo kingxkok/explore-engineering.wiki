@@ -61,9 +61,14 @@ To represent nothingness, because sometimes 0 is not enough.
 
 ### Undefined
 `undefined` is slightly different from `null`
-Although `undefined == null`, `undefined !== null`, that is, `(undefined === null) === false`
+
+Although `undefined == null` (double equals, meaning non-strict comparison), `undefined !== null`, that is, `(undefined === null) === false`.
+
 Strictly speaking, they are different. To be undefined means to not have a value set to it. We have not *defined* a value for it. To be null just means the value isn't there; it doesn't exist; it could have been taken away.
-`var x; //x is undefined; x===undefined`
+
+```javascript
+var x; //x is undefined; x===undefined
+```
 
 
 ### Variables in JavaScript are *dynamically-typed*
