@@ -67,7 +67,8 @@ Although `undefined == null` (double equals, meaning non-strict comparison), `un
 Strictly speaking, they are different. To be undefined means to not have a value set to it. We have not *defined* a value for it. To be null just means the value isn't there; it doesn't exist; it could have been taken away.
 
 ```javascript
-var x; //x is undefined; x===undefined
+var x; //x is undefined
+x===undefined //true
 ```
 
 
