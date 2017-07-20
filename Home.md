@@ -21,4 +21,4 @@ Six data types that are primitives:
 
 and `Object`
 
-We will not talk about Symbols and we'll talk about Objects later.
+We will *not* talk about Symbols and we'll talk about Objects later.
