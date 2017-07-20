@@ -2,12 +2,28 @@
 ### I'm Kai, your mentor. Pleased to meet you.
 ## Lesson notes
 ## W1D1: Basics
-Variables. As their name suggests, they are modifiable values. You can change them. 
+
+## What is JavaScript
+External References:
+[W3Schools](https://www.w3schools.com/js/default.asp),
+[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
+`//MDN stands for More Detailed Notes (lul)`
+
+You can make web pages interactive and responsive with JavaScript.
+
+We'll be using JavaScript to make a simple (or as complex as you want) game.
+
+### Why JavaScript?
+
+**JavaScript makes it easy to display stuff on the screen with the HTML5 canvas element!**
+
+## Variables 
+As their name suggests, they are modifiable values. You can change them. 
 
 External References:
 [W3Schools](https://www.w3schools.com/js/js_datatypes.asp),
 [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
-`//MDN stands for More Detailed Notes (lul)`
+
 
 Types of variables: 
 
