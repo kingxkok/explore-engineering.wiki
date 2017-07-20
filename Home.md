@@ -17,8 +17,7 @@ If you want to learn more, I've linked to
 External References:
 [W3Schools](https://www.w3schools.com/js/default.asp),
 [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
-`//MDN stands for More Detailed Notes (lul)`
-[theNewBoston](https://thenewboston.com/videos.php?cat=10)
+`//MDN stands for More Detailed Notes (lul)`, [theNewBoston](https://thenewboston.com/videos.php?cat=10)
 
 ### Why JavaScript?
 
@@ -29,7 +28,7 @@ As their name suggests, they are modifiable values. You can change them.
 
 External References:
 [W3Schools](https://www.w3schools.com/js/js_datatypes.asp),
-[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures),
 [theNewBoston](https://thenewboston.com/videos.php?cat=10&video=16949)
 
 Types of variables: 
