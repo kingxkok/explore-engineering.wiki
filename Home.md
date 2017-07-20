@@ -5,8 +5,8 @@
 Variables. As their name suggests, they are modifiable values. You can change them. 
 
 External References:
-[W3Schools Page](https://www.w3schools.com/js/js_datatypes.asp),
-[MDN Page](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+[W3Schools](https://www.w3schools.com/js/js_datatypes.asp),
+[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 `//MDN stands for More Detailed Notes (lul)`
 
 Types of variables: 
