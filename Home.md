@@ -36,7 +36,7 @@ There is no Integer rounding (there are no Integers in JavaScript).
 
 We'll learn more quirky stuff about Numbers W1D2.
 
-## Boolean
+### Boolean
 Booleans are yesses or noes (`true` or `false`, strictly speaking)
 ```javascript
 var bool1 = true;
@@ -44,4 +44,21 @@ bool1 || false //true
 var bool2 = false;
 var bool3 = bool1 && bool2; //false
 var bool4 = 5 > 10; //false
+```
+
+### String
+Strings are characters strung together (they can represent names, words, sentences, etc).
+```javascript
+var hello = "hello"; //use quotation marks
+var world = 'world'; //single quotes work too
+var hello_world = hello + " " + world + "!";
+console.log(hello_world); //hello world!
+```
+
+### Variables in JavaScript are *dynamically-typed*
+```javascript
+var somevar = 5;
+somevar = true;
+somevar = "lol";
+somevar = null; //No problem!
 ```
