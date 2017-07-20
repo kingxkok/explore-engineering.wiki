@@ -123,9 +123,6 @@ somevar = null; //No problem!
 
 ## Day 2: Numbers
 
-## Lesson notes
-## W2D2: Numbers 
-
 Non-associative Multiplication
 ```javascript
 > 1.7*1.9*10761.32
@@ -159,3 +156,7 @@ Bit-wise operations
 //bit-wise XOR
 ```
 
+Numbers are in [IEEE754 format](https://youtu.be/YCuoisoYbZU)  
+But, bitwise operations convert Numbers to 32-bit integers for bitwise operations.  
+(Convertor)[https://www.h-schmidt.net/FloatConverter/IEEE754.html]
+`56 => 0x42600000 (01000010011000000000000000000000) in IEEE754 => 0b0...0111000 in 32-bit Integer representation`
