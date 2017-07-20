@@ -125,7 +125,7 @@ somevar = null; //No problem!
 ## Day 2: Numbers
 
 **Non-associative Multiplication**
-Associativity means no matter where you put the brackets, the answer is the same. (A*B)*C equals A*(B*C).  
+Associativity means no matter where you put the brackets, the answer is the same. (A\*B)\*C equals A\*(B\*C).  
 This is not necessarily true in JavaScript (or any other coding language).
 
 ```javascript
@@ -145,6 +145,7 @@ false
 ```
 
 **Bit-wise operations**
+You can manipulate the individual ones and zeroes of Integers!
 ```javascript
 5&3 === 1 //????????????
 94&75 === 74 
