@@ -5,7 +5,7 @@
 Variables. As their name suggests, they are modifiable values. You can change them. 
 
 Types of variables: 
-[W3Schools Page](https://www.w3schools.com/js/js_datatypes.asp)
+[W3Schools Page](https://www.w3schools.com/js/js_datatypes.asp),
 [MDN Page](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
 `//MDN stands for More Detailed Notes (lul)`
 
