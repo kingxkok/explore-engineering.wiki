@@ -11,7 +11,9 @@
 
 ## What is JavaScript
 
-JavaScript is a cross-platform, object-oriented scripting language. Is this gibberish to you? Don't worry. 
+JavaScript is a cross-platform, object-oriented scripting language. JavaScript is pretty different from Java, C, C++, LUA, python, etc.
+
+Is this gibberish to you? Don't worry. 
 
 You will write JavaScript code on [codeshare.io](codeshare.io) (an online collaborative code editor), and/or [sublime text](https://www.sublimetext.com/), a text editor like notepad, for code.  
 Run it on [jsbin.com](https://jsbin.com/?html,output) or make a .html file and run it with Chrome/Firefox/Edge/Safari.
