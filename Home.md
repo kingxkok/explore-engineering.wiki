@@ -9,6 +9,7 @@ JavaScript is a cross-platform, object-oriented scripting language. Is this gibb
 
 You will write JavaScript code on [codeshare.io](codeshare.io) (an online collaborative code editor),  
 and/or [sublime text](https://www.sublimetext.com/), a text editor like notepad, for code.
+And run it on [jsbin.com](https://jsbin.com/?html,output) or make a .html file and run it with Chrome/Firefox/Edge/Safari.
 
 **Key point:** You can make web pages interactive and responsive with JavaScript.
 
