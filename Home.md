@@ -55,6 +55,17 @@ var hello_world = hello + " " + world + "!";
 console.log(hello_world); //hello world!
 ```
 
+### Null
+To represent nothingness, because sometimes 0 is not enough.
+`null === 0 //false`
+
+### Undefined
+`undefined` is slightly different from `null`
+Although `undefined == null`, `undefined !== null`, that is, `(undefined === null) === false`
+Strictly speaking, they are different. To be undefined means to not have a value set to it. We have not *defined* a value for it. To be null just means the value isn't there; it doesn't exist; it could have been taken away.
+`var x; //x is undefined; x===undefined`
+
+
 ### Variables in JavaScript are *dynamically-typed*
 ```javascript
 var somevar = 5;
