@@ -42,7 +42,7 @@ External References:
 [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures),
 [theNewBoston](https://thenewboston.com/videos.php?cat=10&video=16949)
 
-Types of variables: 
+### Types of variables: 
 
 The latest ECMAScript standard defines seven data types:
 
@@ -57,6 +57,8 @@ Six data types that are primitives:
 and `Object`
 
 We will *not* talk about `Symbols` and we'll talk about `Object`s later.
+
+### [Variables in JavaScript are *dynamically-typed*](Variables-in-JavaScript-are-*dynamically-typed*)
 
 ### Number
 Numbers are numbers!
