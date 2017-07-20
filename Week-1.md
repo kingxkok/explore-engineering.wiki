@@ -161,7 +161,8 @@ You can manipulate the individual ones and zeroes of Integers!
 //bit-wise XOR
 ```
 
-### Numbers are in 64-bit [IEEE754 format](https://youtu.be/YCuoisoYbZU) [Wikipedia Page](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)   
+### Numbers are in 64-bit [IEEE754 format](https://youtu.be/YCuoisoYbZU)   
+[Wikipedia Page for IEEE754](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)     
 They have one sign bit, eleven exponent bits, fifty two explicitly stored mantissa bits (53 bits of significand precision).  
 [Decimal to IEEE754 Convertor](https://www.h-schmidt.net/FloatConverter/IEEE754.html)   
 
