@@ -4,7 +4,7 @@
 ## Contents
 1. [What is JavaScript](#what-is-javascript)
 2. [Variables](#variables)
-3. [Numbers](#numbers)
+3. [Number](#number)
 
 
 ## Lesson notes
