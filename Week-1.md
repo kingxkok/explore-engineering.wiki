@@ -7,7 +7,7 @@
 
 
 ## Lesson notes
-## W1D1: Basics
+## Day 1: Basics
 
 ## What is JavaScript
 
@@ -119,3 +119,43 @@ somevar = true;
 somevar = "lol";
 somevar = null; //No problem!
 ```
+
+
+## Day 2: Numbers
+
+## Lesson notes
+## W2D2: Numbers 
+
+Non-associative Multiplication
+```javascript
+> 1.7*1.9*10761.32
+34759.0636
+> 1.7*(1.9*10761.32)
+34759.063599999994
+> var i = 989889898
+> var j = 8762536687
+> var k = 827365763
+> i*j*k
+7.176526403341059e+27
+> i*(j*k)
+7.17652640334106e+27
+> i*j*k === i*(j*k)
+false
+```
+
+Bit-wise operations
+```javascript
+5&3 === 1 //????????????
+94&75 === 74 
+//because binary 94 => 0b1011110
+//because binary 75 => 0b1001011
+//every bit ANDed   => 0b1001010 === 74
+
+7|4 === 7
+11|6 === 15
+//bit-wise OR
+
+7^6 === 1
+//bit-wise XOR
+```
+
