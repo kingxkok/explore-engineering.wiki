@@ -35,3 +35,13 @@ x/z //1.6666666666666667
 There is no Integer rounding (there are no Integers in JavaScript).
 
 We'll learn more quirky stuff about Numbers W1D2.
+
+## Boolean
+Booleans are yesses or noes (`true` or `false`, strictly speaking)
+```javascript
+var bool1 = true;
+bool1 || false //true
+var bool2 = false;
+var bool3 = bool1 && bool2; //false
+var bool4 = 5 > 10; //false
+```
