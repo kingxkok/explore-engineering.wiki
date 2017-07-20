@@ -58,7 +58,7 @@ and `Object`
 
 We will *not* talk about `Symbols` and we'll talk about `Object`s later.
 
-### [Variables in JavaScript are *dynamically-typed*](#variables-in-javascript-are-dynamically-typed-1)
+### Note: [Variables in JavaScript are *dynamically-typed*](#variables-in-javascript-are-dynamically-typed-1)
 
 ### Number
 Numbers are numbers!
@@ -110,6 +110,7 @@ x===undefined //true
 
 
 ### Variables in JavaScript are *dynamically-typed*
+You can change a variable from undefined to a Number to a String to a Null to an Object, even a function...
 ```javascript
 var somevar = 5;
 somevar = true;
