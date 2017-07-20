@@ -124,7 +124,7 @@ somevar = null; //No problem!
 
 ## Day 2: Numbers
 
-**Non-associative Multiplication**
+**Non-associative Multiplication**  
 Associativity means no matter where you put the brackets, the answer is the same. (A\*B)\*C equals A\*(B\*C).  
 This is not necessarily true in JavaScript (or any other coding language).
 
@@ -144,7 +144,7 @@ This is not necessarily true in JavaScript (or any other coding language).
 false
 ```
 
-**Bit-wise operations**
+**Bit-wise operations**  
 You can manipulate the individual ones and zeroes of Integers!
 ```javascript
 5&3 === 1 //????????????
@@ -164,4 +164,5 @@ You can manipulate the individual ones and zeroes of Integers!
 ### Numbers are in [IEEE754 format](https://youtu.be/YCuoisoYbZU)  
 But, bitwise operations convert Numbers to 32-bit integers for bitwise operations.  
 (Convertor)[https://www.h-schmidt.net/FloatConverter/IEEE754.html]
-`56 => 0x42600000 (01000010011000000000000000000000) in IEEE754 => 0b0...0111000 in 32-bit Integer representation`
+`56 => 0x42600000 (01000010011000000000000000000000) in IEEE754 => 0b0...0111000 in [two's complement, signed 32-bit Integer representation](http://www.tfinley.net/notes/cps104/twoscomp.html)`
+
