@@ -14,4 +14,5 @@ Six data types that are primitives:
 * Number
 * String
 * Symbol (new in ECMAScript 6)
+
 and Object
