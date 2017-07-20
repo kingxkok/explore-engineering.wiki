@@ -4,14 +4,20 @@
 ## W1D1: Basics
 
 ## What is JavaScript
+
+JavaScript is a cross-platform, object-oriented scripting language. Is this gibberish to you? Don't worry. 
+
+**Key point:** You can make web pages interactive and responsive with JavaScript.
+
+### Major Key
+We'll be using JavaScript to make a simple (or as complex as you want) game.
+
+If you want to learn more, I've linked to
+
 External References:
 [W3Schools](https://www.w3schools.com/js/default.asp),
 [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
 `//MDN stands for More Detailed Notes (lul)`
-
-You can make web pages interactive and responsive with JavaScript.
-
-We'll be using JavaScript to make a simple (or as complex as you want) game.
 
 ### Why JavaScript?
 
