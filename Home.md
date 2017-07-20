@@ -24,8 +24,10 @@ and `Object`
 We will *not* talk about Symbols and we'll talk about Objects later.
 
 ### Number
-`var x = 5;`
+```javascript
+var x = 5;
 
-`var y = 10.1;`
+var y = 10.1;
 
-`x*y // 50.5`
+x*y // 50.5
+```
