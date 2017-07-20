@@ -30,7 +30,8 @@ var x = 5;
 var y = 10.1;
 x*y // 50.5
 var z = 3;
-x/z //1.6666666666666667 there is no Integer rounding (there are no Integers in JavaScript)
-
+x/z //1.6666666666666667 
 ```
+There is no Integer rounding (there are no Integers in JavaScript).
+
 We'll learn more quirky stuff about Numbers W1D2.
