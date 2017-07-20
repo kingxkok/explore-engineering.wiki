@@ -58,7 +58,7 @@ and `Object`
 
 We will *not* talk about `Symbols` and we'll talk about `Object`s later.
 
-### [Variables in JavaScript are *dynamically-typed*](Variables-in-JavaScript-are-*dynamically-typed*)
+### [Variables in JavaScript are *dynamically-typed*](variables-in-javascript-are-dynamically-typed-1)
 
 ### Number
 Numbers are numbers!
