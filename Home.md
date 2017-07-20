@@ -1,5 +1,5 @@
 # Welcome to PONG: Video Game Design Project
-
+### I'm Kai, your mentor. Pleased to meet you.
 ## Lesson notes
 ## W1D1: Basics
 Variables. As their name suggests, they are modifiable values. You can change them. 
