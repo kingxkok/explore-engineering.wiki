@@ -1,14 +1,10 @@
 # Welcome to PONG: Video Game Design Project
 ### Hi! I'm Kai, your mentor. Pleased to meet you.
 
-# Table of Contents
+## Contents
 1. [What is JavaScript](#what-is-javascript)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
+2. [Variables](#variables)
 
-## Example
-## Example2
-## Third Example
 
 ## Lesson notes
 ## W1D1: Basics
@@ -51,11 +47,11 @@ Types of variables:
 The latest ECMAScript standard defines seven data types:
 
 Six data types that are primitives: 
-* `Number`
-* `Boolean`
-* `Null`
-* `Undefined`
-* `String`
+* [`Number`](#number)
+* [`Boolean`](#boolean)
+* [`Null`](#null)
+* [`Undefined`](#undefined)
+* [`String`](#string)
 * `Symbol` (new in ECMAScript 6)
 
 and `Object`
