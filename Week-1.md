@@ -161,10 +161,12 @@ You can manipulate the individual ones and zeroes of Integers!
 //bit-wise XOR
 ```
 
-### Numbers are in 64-bit [IEEE754 format](https://youtu.be/YCuoisoYbZU)  
-They have one sign bit, eleven exponent bits, fifty two explicitly stored mantissa bits (53 bits of significand precision)  
+### Numbers are in 64-bit [IEEE754 format](https://youtu.be/YCuoisoYbZU) [Wikipedia Page](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)   
+They have one sign bit, eleven exponent bits, fifty two explicitly stored mantissa bits (53 bits of significand precision).  
 [Decimal to IEEE754 Convertor](https://www.h-schmidt.net/FloatConverter/IEEE754.html)   
-But, bitwise operations convert Numbers to 32-bit, [2's complement signed integers](http://www.tfinley.net/notes/cps104/twoscomp.html) for bitwise operations.  
+
+
+But, bitwise operations convert Numbers to 32-bit, [2's complement signed integers].(http://www.tfinley.net/notes/cps104/twoscomp.html) for bitwise operations.  
 
 `56 => 0x42600000 (01000010011000000000000000000000) in IEEE754 => 0b0...0111000 in two's complement, signed 32-bit Integer representation.`
 
