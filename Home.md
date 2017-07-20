@@ -8,11 +8,11 @@ Types of variables: [W3Schools Page](https://www.w3schools.com/js/js_datatypes.a
 
 The latest ECMAScript standard defines seven data types:
 Six data types that are primitives: 
-* Boolean
-* Null
-* Undefined
-* Number
-* String
-* Symbol (new in ECMAScript 6)
+* `Boolean`
+* `Null`
+* `Undefined`
+* `Number`
+* `String`
+* `Symbol` (new in ECMAScript 6)
 
-and Object
+and `Object`
