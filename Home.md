@@ -83,7 +83,7 @@ console.log(hello_world); //hello world!
 ```
 
 ### Null
-To represent nothingness, because sometimes 0 is not enough.
+To represent nothingness, because sometimes 0 is not enough.  
 `null === 0 //false`
 
 ### Undefined
