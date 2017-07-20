@@ -10,7 +10,7 @@ JavaScript is a cross-platform, object-oriented scripting language. Is this gibb
 **Key point:** You can make web pages interactive and responsive with JavaScript.
 
 ### Major Key
-We'll be using JavaScript to make a simple (or as complex as you want) game.
+We'll be using JavaScript to make a simple game. You can then extend the game however you want.
 
 If you want to learn more, I've linked to
 
