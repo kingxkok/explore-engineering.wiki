@@ -200,6 +200,8 @@ You can manipulate the individual ones and zeroes of Integers (only of whole num
 [Why is this useful?](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators#Examples)
 
 ### Exercises
-* [Conversion](http://east82.com/howto/ip_addressing/docs/Conversion_Worksheet.pdf)
-* [More Conversion](https://www.harding.edu/dsteil/170/class%20resources/homework/binaryhexdecimalworksheet.pdf)
+* [Hex, Dec, Binary conversion](http://east82.com/howto/ip_addressing/docs/Conversion_Worksheet.pdf)
+* [More](https://www.harding.edu/dsteil/170/class%20resources/homework/binaryhexdecimalworksheet.pdf)
+* [Write a two random decimals in IEEE 64-bit format](https://www.random.org/decimal-fractions/)
+* [Bit Manipulation Lab](https://codeshare.io/5NeN1m)
 
