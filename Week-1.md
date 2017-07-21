@@ -121,11 +121,9 @@ somevar = "lol";
 somevar = null; //No problem!
 ```
 
-### if-else and switch-case
-<https://www.w3schools.com/js/js_if_else.asp>
+### [if-else and switch-case](https://www.w3schools.com/js/js_if_else.asp)
 
-### console.log and alert
-<https://www.w3schools.com/js/js_output.asp>
+### [console.log and alert](https://www.w3schools.com/js/js_output.asp)
 
 ### Project
 [**Approve vs. Not Approve**](https://codeshare.io/GLWyeb)
