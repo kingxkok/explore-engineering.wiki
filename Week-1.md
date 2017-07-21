@@ -2,9 +2,9 @@
 ### Hi! I'm Kai, your mentor. Pleased to meet you.
 
 ### Quick Links
-[Online REPL](https://repl.it/languages/javascript)
-[Prototype PONG](https://evening-bayou-26164.herokuapp.com/)
-[Program Site](https://sites.google.com/site/2017exploreengineeringatucla/projects/computer-graphic-design-project)
+[Online REPL](https://repl.it/languages/javascript), 
+[Prototype PONG](https://evening-bayou-26164.herokuapp.com/), 
+[Program Site](https://sites.google.com/site/2017exploreengineeringatucla/projects/computer-graphic-design-project), 
 
 ## Contents
 1. [What is JavaScript](#what-is-javascript)
