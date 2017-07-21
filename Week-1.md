@@ -154,9 +154,9 @@ Experiment with some numbers: [Decimal to IEEE754 Convertor](http://www.explorin
 
 But, bitwise operations convert Numbers to 32-bit, [2's complement signed integers](http://www.tfinley.net/notes/cps104/twoscomp.html) for bitwise operations. Floating-point numbers are rounded toward 0.  
 
-` 56 => 0 10000000100 1100000000000000000000000000000000000000000000000000 in IEEE754 => 0b0...0111000 in two's complement, signed 32-bit Integer representation.`  
+` 56 => 0 10000000100 1100000000000000000000000000000000000000000000000000 in IEEE754 => 0b00...0111000 in two's complement, signed 32-bit Integer representation.`  
 `-28 => 1 10000000011 1100000000000000000000000000000000000000000000000000 => 0b11...1100100`  
-`56&28 => 0b0...0011000`
+`56&-28 => 0b00...0111000&0b11...1100100 => 0b0...0011000`
 
 
 **Bit-wise operations**  
