@@ -125,8 +125,7 @@ somevar = null; //No problem!
 
 ### [console.log and alert](https://www.w3schools.com/js/js_output.asp)
 
-### Project
-[**Approve vs. Not Approve**](https://codeshare.io/GLWyeb)
+### Project: [**Approve vs. Not Approve**](https://codeshare.io/GLWyeb)
 
 
 ## Day 2: Numbers
