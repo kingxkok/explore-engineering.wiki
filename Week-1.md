@@ -175,6 +175,10 @@ You can manipulate the individual ones and zeroes of Integers (only of whole num
 
 7^6 === 1
 //bit-wise XOR
+
+7<<2 === 28
+//left shift
 ```
+[Why is this useful?](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators#Examples)
 
 
