@@ -121,10 +121,19 @@ somevar = "lol";
 somevar = null; //No problem!
 ```
 
+### if-else and switch-case
+<https://www.w3schools.com/js/js_if_else.asp>
+
+### console.log and alert
+<https://www.w3schools.com/js/js_output.asp>
+
+### Project
+[**Approve vs. Not Approve**](https://codeshare.io/GLWyeb)
+
 
 ## Day 2: Numbers
 
-**Non-associative Multiplication**  
+### Non-associative Multiplication
 Associativity means no matter where you put the brackets, the answer is the same. (A\*B)\*C equals A\*(B\*C).  
 This is not necessarily true in JavaScript (or any other coding language).
 
@@ -159,7 +168,7 @@ But, bitwise operations convert Numbers to 32-bit, [2's complement signed intege
 `56&-28 => 0b00...0111000&0b11...1100100 => 0b0...0011000`
 
 
-**Bit-wise operations**  
+### Bit-wise operations
 You can manipulate the individual ones and zeroes of Integers (only of whole numbers)!  
 [Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators)
 ```javascript
