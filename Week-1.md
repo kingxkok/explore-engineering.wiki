@@ -166,9 +166,9 @@ But, bitwise operations convert Numbers to 32-bit, [2's complement signed intege
 [**Hexadecimal is a more compact way of representing binary**](http://www.mathsisfun.com/binary-decimal-hexadecimal.html)  
 In hexadecimal (base-16) it goes 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F!  
 ```javascript
-0b1011 => 0xB  
-0b11110100 => 0xF4 //a good band
-0b 1011 1010 1100 => 0xBAD //:c
+0b1011 === 0xB  
+0b11110100 === 0xF4 //a good band
+0b101110101100 === 0xBAD //:c
 ```
 
 
