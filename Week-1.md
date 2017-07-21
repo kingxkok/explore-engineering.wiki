@@ -144,6 +144,21 @@ This is not necessarily true in JavaScript (or any other coding language).
 false
 ```
 
+**Why?**
+### Numbers are in 64-bit [IEEE754 format](https://youtu.be/YCuoisoYbZU), [Wikipedia Page for IEEE754](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)    
+
+They have one sign bit, eleven exponent bits, fifty two explicitly stored mantissa bits (53 bits of significand precision).  
+
+Experiment with some numbers: [Decimal to IEEE754 Convertor](https://www.h-schmidt.net/FloatConverter/IEEE754.html)   
+
+
+But, bitwise operations convert Numbers to 32-bit, [2's complement signed integers](http://www.tfinley.net/notes/cps104/twoscomp.html) for bitwise operations. Floating-point numbers are rounded toward 0.  
+
+` 56 => 0 10000000100 1100000000000000000000000000000000000000000000000000 in IEEE754 => 0b0...0111000 in two's complement, signed 32-bit Integer representation.`
+`-28 => 1 10000000011 1100000000000000000000000000000000000000000000000000 => 0b11...1100100`
+`56&28 => 0b0...0011000`
+
+
 **Bit-wise operations**  
 You can manipulate the individual ones and zeroes of Integers (only of whole numbers)!  
 [Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators)
@@ -162,18 +177,4 @@ You can manipulate the individual ones and zeroes of Integers (only of whole num
 //bit-wise XOR
 ```
 
-### Numbers are in 64-bit [IEEE754 format](https://youtu.be/YCuoisoYbZU), [Wikipedia Page for IEEE754](https://en.wikipedia.org/wiki/Double-precision_floating-point_format)    
-
- 
-They have one sign bit, eleven exponent bits, fifty two explicitly stored mantissa bits (53 bits of significand precision).  
-
-Experiment with some numbers: [Decimal to IEEE754 Convertor](https://www.h-schmidt.net/FloatConverter/IEEE754.html)   
-
-
-But, bitwise operations convert Numbers to 32-bit, [2's complement signed integers](http://www.tfinley.net/notes/cps104/twoscomp.html) for bitwise operations. Floating-point numbers are rounded toward 0.  
-
-`56 => 0 10000000100 1100000000000000000000000000000000000000000000000000 in IEEE754 => 0b0...0111000 in two's complement, signed 32-bit Integer representation.`
-
-`28 => 0 10000000011 1100000000000000000000000000000000000000000000000000 => 0b11...1100100`
-`56&28
 
