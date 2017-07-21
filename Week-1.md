@@ -157,12 +157,19 @@ They have one sign bit, eleven exponent bits, fifty two explicitly stored mantis
 
 Experiment with some numbers: [Decimal to IEEE754 Convertor](http://www.exploringbinary.com/floating-point-converter/)   
 
-
 But, bitwise operations convert Numbers to 32-bit, [2's complement signed integers](http://www.tfinley.net/notes/cps104/twoscomp.html) for bitwise operations. Floating-point numbers are rounded toward 0.  
 
 ` 56 => 0 10000000100 1100000000000000000000000000000000000000000000000000 in IEEE754 => 0b00...0111000 in two's complement, signed 32-bit Integer representation.`  
 `-28 => 1 10000000011 1100000000000000000000000000000000000000000000000000 => 0b11...1100100`  
 `56&-28 => 0b00...0111000&0b11...1100100 => 0b0...0011000`
+
+[**Hexadecimal is a more compact way of representing binary**](http://www.mathsisfun.com/binary-decimal-hexadecimal.html)  
+In hexadecimal (base-16) it goes 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F!  
+```javascript
+0b1011 => 0xB  
+0b11110100 => 0xF4 //a good band
+0b 1011 1010 1100 => 0xBAD //:c
+```
 
 
 ### Bit-wise operations
