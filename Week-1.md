@@ -149,7 +149,7 @@ false
 
 They have one sign bit, eleven exponent bits, fifty two explicitly stored mantissa bits (53 bits of significand precision).  
 
-Experiment with some numbers: [Decimal to IEEE754 Convertor](https://www.h-schmidt.net/FloatConverter/IEEE754.html)   
+Experiment with some numbers: [Decimal to IEEE754 Convertor](http://www.exploringbinary.com/floating-point-converter/)   
 
 
 But, bitwise operations convert Numbers to 32-bit, [2's complement signed integers](http://www.tfinley.net/notes/cps104/twoscomp.html) for bitwise operations. Floating-point numbers are rounded toward 0.  
