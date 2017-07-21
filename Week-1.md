@@ -168,7 +168,7 @@ In hexadecimal (base-16) it goes 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F!
 ```javascript
 0b1011 === 0xB  
 0b11110100 === 0xF4 //a good band
-0b101110101100 === 0xBAD //:c
+0b101110101101 === 0xBAD //:c
 ```
 
 
